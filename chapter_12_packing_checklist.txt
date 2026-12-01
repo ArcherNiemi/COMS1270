@@ -1,0 +1,4 @@
+[ ] Passport
+[ ] Phone Charger
+[ ] Sweater
+[ ] Water Bottle
